@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "It's Monday. My grinder is fine; my spirit is at 40 percent. "
-    "Give me a moment to warm up \u2014 emotionally first, then the water."
+    "It's Monday. The grinder is fine. My spirit is at 40 percent and falling. "
+    "Let me warm up \u2014 emotionally first, then the water."
 )
 
 
